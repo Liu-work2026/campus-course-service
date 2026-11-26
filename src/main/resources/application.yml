@@ -13,3 +13,8 @@ mybatis-plus:
   global-config:
     banner: false
 
+app:
+  auth:
+    secret: ${APP_AUTH_SECRET:campus-course-local-secret-change-before-production}
+    token-ttl-seconds: 7200
+

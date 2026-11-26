@@ -1,5 +1,10 @@
 recorded_at,metric,scenario,dataset_size,iterations,before,after,tool,evidence_file,notes
-2026-11-26,测试用例数,JUnit,,,,5,Maven Surefire,target/surefire-reports,5 passed; 0 failed
+2026-11-26,测试用例数,JUnit,,,,11,Maven Surefire,target/surefire-reports,11 passed; 0 failed
 2026-11-26,核心数据表数,MySQL 8.4,,,,6,Docker Compose,C:\Users\Public\Documents\mysql-table-assert.log,SHOW TABLES returns 6 application tables
-2026-11-26,接口数,Controller mapping,,,,1,rg,src/main/java,GET /api/health
+2026-11-26,接口数,Controller mapping,,,,11,rg,src/main/java,health/auth/course/enrollment/behavior/recommendation/admin
 2026-11-26,健康接口状态,Spring Boot + MySQL,,,,UP,Invoke-RestMethod,target/app-run.log,/api/health returned code=0
+2026-11-26,演示用户数,MySQL 8.4,,,,2,MySQL CLI,database/init/002-data.sql,student + admin
+2026-11-26,演示课程数,MySQL 8.4,,,,8,MySQL CLI,database/init/002-data.sql,模拟课程数据
+2026-11-26,重复选课拦截,API 联调,,,,409,Invoke-RestMethod,docs/project-log.md,duplicate enrollment rejected
+2026-11-26,未登录拦截,API 联调,,,,401,Invoke-RestMethod,docs/project-log.md,missing token rejected
+2026-11-26,越权拦截,API 联调,,,,403,Invoke-RestMethod,docs/project-log.md,student admin request rejected
