@@ -1,0 +1,5 @@
+recorded_at,metric,scenario,dataset_size,iterations,before,after,tool,evidence_file,notes
+2026-11-26,测试用例数,JUnit,,,,5,Maven Surefire,target/surefire-reports,5 passed; 0 failed
+2026-11-26,核心数据表数,MySQL 8.4,,,,6,Docker Compose,C:\Users\Public\Documents\mysql-table-assert.log,SHOW TABLES returns 6 application tables
+2026-11-26,接口数,Controller mapping,,,,1,rg,src/main/java,GET /api/health
+2026-11-26,健康接口状态,Spring Boot + MySQL,,,,UP,Invoke-RestMethod,target/app-run.log,/api/health returned code=0
